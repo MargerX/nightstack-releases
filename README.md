@@ -17,11 +17,11 @@ Get the latest version from the [Releases page](../../releases/latest).
 
 **You need** a Mac with Apple silicon (M1 or later) and macOS 26 or later.
 
-1. Download the `Nightstack` file under **Assets**.
-2. Open it and move Nightstack to your Applications folder.
+1. Download `Nightstack.dmg` under **Assets**.
+2. Open it and drag Nightstack onto Applications.
 3. Open Nightstack and drop a folder of photos on the window.
 
-When a newer version is out, an **Update Available** button appears at the bottom of the sidebar. It shows what's new and opens the download page. Download the new version, quit Nightstack and replace the old copy.
+When a newer version is out, an **Update Available** button appears at the bottom of the sidebar. It shows what's new and opens the download page. Download the new version, quit Nightstack, drag the new one onto Applications and choose **Replace**.
 
 GitHub adds two "Source code" files to every release. They hold only this page and the guide, not the app or its code. You don't need them.
 
