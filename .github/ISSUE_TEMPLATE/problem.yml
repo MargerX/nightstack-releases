@@ -1,0 +1,25 @@
+name: Report a problem
+description: Something in Nightstack went wrong or looks wrong
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The easiest way here is **Help ▸ Report a Problem…** in Nightstack: it fills in the details for you.
+
+        Everyone can read this page, so leave out anything private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you do, and what went wrong?
+      description: Which camera and lens, how many photos, and what you expected instead. A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details from Nightstack
+      description: The version (Nightstack ▸ About Nightstack), your macOS version and your Mac.
+    validations:
+      required: true

@@ -1,0 +1,19 @@
+name: Request a feature
+description: Something Nightstack should be able to do
+title: "Request: "
+labels: ["request"]
+body:
+  - type: markdown
+    attributes:
+      value: Everyone can read this page. Not every request can be built, but all of them are read.
+  - type: textarea
+    id: what
+    attributes:
+      label: What should Nightstack do, and what would you use it for?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details from Nightstack
+      description: Filled in by Nightstack. You can leave it empty.
